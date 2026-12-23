@@ -1,0 +1,7 @@
+streamlit
+pandas
+openpyxl
+requests
+fpdf2
+Pillow
+streamlit-js-eval
